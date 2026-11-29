@@ -1,5 +1,5 @@
 {
-  "note": "Copie du programme (feuille Événements) pour le référencement : pages des spectacles, données Google, sitemap. Mise à jour du 16.11.2026. Si une date, une heure ou un tarif change dans l'appli, mettre à jour ce fichier puis relancer node outils/referencement.js.",
+  "note": "Copie du programme (feuille Événements) pour le référencement : pages des spectacles, données Google, sitemap. Mise à jour du 29.11.2026. Si une date, une heure ou un tarif change dans l'appli, mettre à jour ce fichier puis relancer node outils/referencement.js.",
   "representations": [
     ["Ecc02a18c83","Ma vie tout simplement","2026-12-03","20:00","Environ 1 h","Au chapeau","photos/ma-vie-2.webp"],
     ["Ee7d6134646","Hurler sous l'eau","2026-12-04","19:45","55 min","Prix libre, 10 francs conseillés","photos/hurler-z3.webp"],
@@ -22,6 +22,7 @@
     ["E1f9d997496","Sur le rivage de Gaza","2026-12-15","20:30","Environ 1 h","25 francs (tarif réduit 20 francs)",""],
     ["Eed2f4c8999","Acrobaties littéraires","2026-12-16","19:30","","Plein tarif : 20 francs\nTarif réduit : 15 francs\nSpectacle + livre* : 40 francs\nSpectacle + livre*, tarif réduit : 35 francs\n* Avec un exemplaire du livre « Lettres de gares et trains » (26 francs en librairie).","photos/partir-a.webp"],
     ["E2589542b3e","Acrobaties littéraires","2026-12-17","19:30","","Plein tarif : 20 francs\nTarif réduit : 15 francs\nSpectacle + livre* : 40 francs\nSpectacle + livre*, tarif réduit : 35 francs\n* Avec un exemplaire du livre « Lettres de gares et trains » (26 francs en librairie).","photos/partir-a.webp"],
+    ["Eea0e8028fa","C'est quoi ce cirque","2026-12-18","19:00","30 min","Au chapeau",""],
     ["Eec7d133644","Sur le rivage de Gaza","2026-12-18","20:30","Environ 1 h","25 francs (tarif réduit 20 francs)",""],
     ["Ec98f518113","Ici sont les dragons","2026-12-19","17:00","45 min","Au chapeau, 10 francs conseillés",""],
     ["E2271827110","Corde et cordes","2026-12-19","18:00","15 min","Prix libre, 5 francs conseillés, 10 francs de soutien",""],
