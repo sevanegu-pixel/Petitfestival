@@ -25,6 +25,8 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: .
+      # Laisse à GitHub le temps d'enregistrer le paquet (le 1.12.2026, le déploiement ne le trouvait pas s'il partait tout de suite).
+      - run: sleep 30
       - id: deployment
         uses: actions/deploy-pages@v4
         with:
