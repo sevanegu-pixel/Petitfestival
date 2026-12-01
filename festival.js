@@ -137,12 +137,14 @@ window.SPECTACLES = {
   },
   "I.A Ma Chère": {
     photos: [
+      // ia-ma-chere-4 = photo choisie par Jordan le 1.12.2026 (celle de son post Instagram) ; la feuille la met en tête.
+      { src: "photos/ia-ma-chere-4.webp", credit: "Photo : Jordan Fraser Emery" },
+      { src: "photos/ia-ma-chere-5.webp", credit: "Photo : Jordan Fraser Emery" },
       { src: "photos/ia-ma-chere-2.webp", credit: "Photo : Jordan Fraser Emery" },
-      { src: "photos/ia-ma-chere-3.webp", credit: "Photo : Jordan Fraser Emery" },
-      { src: "photos/ia-ma-chere-4.webp", credit: "Photo : Jordan Fraser Emery" }
+      { src: "photos/ia-ma-chere-3.webp", credit: "Photo : Jordan Fraser Emery" }
     ],
     videos: [{ url: "https://youtu.be/w1-ZoSAk0B4", titre: "Extrait vidéo" }],
-    photo: "photos/ia-ma-chere-2.webp",
+    photo: "photos/ia-ma-chere-4.webp",
     credit: "Photo : Jordan Fraser Emery",
     compagnie: "Jordan Fraser Emery",
     discipline: "Performance et art numérique",
