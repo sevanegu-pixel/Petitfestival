@@ -416,6 +416,7 @@
           .catch(function () { resultats.push({ e: e, ok: false, erreur: 'problème de connexion' }); suivant(i + 1); });
       })(0);
       function fin() {
+        resaFaite = true;
         var ok = resultats.filter(function (r) { return r.ok; }), ko = resultats.filter(function (r) { return !r.ok; });
         f.outerHTML = '<div class="merci"><h3>' + (ok.length ? 'Merci !' : 'Ça n\'a pas marché') + '</h3>' +
           (ok.length ? '<p>' + esc(d.places) + ' place' + (d.places > 1 ? 's' : '') + ' réservée' + (d.places > 1 ? 's' : '') + ' pour :</p><ul class="resultats">' + ok.map(function (r) { return '<li><b>' + esc(r.e.debut || '') + '</b> ' + esc(r.e.titre) + '</li>'; }).join('') + '</ul><p>Un e-mail de confirmation vient de partir à <b>' + esc(d.email) + '</b> pour chaque spectacle.</p>' : '') +
@@ -520,6 +521,7 @@
         .then(function (r) { return r.json(); })
         .then(function (r) {
           if (!r.ok) { bt.disabled = false; bt.textContent = libelle; return montrer(r.erreur || 'La réservation n\'a pas pu être enregistrée.'); }
+          resaFaite = true;
           if (r.attente) f.outerHTML = '<div class="merci"><h3>C\'est noté</h3><p>Vous êtes sur la liste d\'attente pour « ' + esc(e.titre) + ' » (' + esc(d.places) + ' place' + (d.places > 1 ? 's' : '') + '). Dès qu\'une place se libère, nous vous écrivons à <b>' + esc(d.email) + '</b>.</p><p><a href="programme.html">Voir les autres spectacles</a></p></div>';
           else f.outerHTML = '<div class="merci"><h3>Merci !</h3><p>Votre réservation de ' + esc(d.places) + ' place' + (d.places > 1 ? 's' : '') +
             ' pour « ' + esc(e.titre) + ' » est confirmée' + (d.options.length ? ' (' + esc((e.options || []).filter(function (o) { return d.options.indexOf(o.id) >= 0; }).map(function (o) { return o.nom; }).join(', ')) + ')' : '') + '.</p><p>' + (r.mailEnvoye === false ? 'Nous vous écrirons à ' : 'Un e-mail de confirmation vient de partir à ') +
@@ -536,6 +538,7 @@
       if (e) afficherFiche(e); else afficherProgramme();
     }
     function enSaisie() { var f = document.getElementById('resa'); return f && Array.prototype.some.call(f.querySelectorAll('input,textarea'), function (i) { return i.value && !i.classList.contains('piege'); }); }
+    var resaFaite = false; // après une réservation, ne pas réafficher la fiche (sinon « C'est complet » remplace le « Merci ! »)
     window.PF_RAFRAICHIR = route;
     addEventListener('hashchange', route);
     // Aperçu en direct depuis l'appli de gestion : elle envoie l'événement en cours de modification (même pas enregistré).
@@ -551,7 +554,7 @@
       if (premier) { var cible = document.getElementById('ev-' + b.id); if (cible) setTimeout(function () { cible.scrollIntoView({ block: 'center' }); }, 60); }
     });
     route();
-    charger(function (miseAJour) { if (miseAJour && (enSaisie() || BROUILLON)) return; route(); jsonLd(evenements); });
+    charger(function (miseAJour) { if (miseAJour && (enSaisie() || BROUILLON || resaFaite)) return; route(); jsonLd(evenements); });
   }
 
   // Données structurées pour Google (événements)
