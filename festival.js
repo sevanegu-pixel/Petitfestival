@@ -87,12 +87,14 @@ window.SPECTACLES = {
   },
   "Mise à Mâle": {
     photos: [
-      { src: "photos/mise-a-male-1.webp", credit: "Photo : Antonio Anguiano" },
+      { src: "photos/mise-a-male-1.webp", credit: "Affiche : Antonio Anguiano" },
+      { src: "photos/mise-a-male-5.webp", credit: "Photo : Antonio Anguiano" },
       { src: "photos/mise-a-male.webp", credit: "Photo : Antonio Anguiano" },
       { src: "photos/mise-a-male-2.webp", credit: "Photo : Antonio Anguiano" },
       { src: "photos/mise-a-male-4.webp", credit: "Photo : Antonio Anguiano" },
       { src: "photos/mise-a-male-3.webp", credit: "Photo : Antonio Anguiano" }
     ],
+    entier: true, // affiche en hauteur (dessin d'Antonio, 4.12) : montrée en entière, centrée
     compagnie: "Antonio Anguiano",
     discipline: "Cirque et théâtre physique",
     duree: "30 min",
